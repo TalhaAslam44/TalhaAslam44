@@ -115,7 +115,7 @@ I've built end-to-end ML pipelines, multi-agent LLM systems, and multilingual NL
 
 ### 🎓 Education
 
-- **MS Data Science** — FAST-NUCES, Islamabad *(Aug 2024 – Feb 2027)*
+- **MS Data Science** — FAST-NUCES, Islamabad *(Aug 2024 – jan 2027)*
 - **BS Mathematics** — COMSATS University Islamabad *(Sep 2020 – Feb 2024)*
 
 ---
